@@ -518,7 +518,7 @@
   </div>
 </section>
 
-<section class="slide section-slide" data-title="Part 4: Limitations" data-notes="Speaker: Sandy. Section slide.">
+<section class="slide section-slide" data-title="Part 4: Limitations" data-notes="Speaker: Sandy. 'Thanks, Charlie and Yuxian. Next, the limitations of our measurement.' Then click.">
   <div class="sec-main">
     <div class="sec-n reveal">04</div>
     <div class="sec-body reveal d1">
@@ -530,7 +530,7 @@
   <ol class="sec-nav reveal d2"><li class=""><span>01</span>Project background</li><li class=""><span>02</span>Methodology</li><li class=""><span>03</span>Data and findings</li><li class="on"><span>04</span>Limitations</li><li class=""><span>05</span>Recommendations</li><li class=""><span>06</span>Next steps</li></ol>
 </section>
 
-<section class="slide" data-title="Limitations" data-notes="Speaker: Sandy. Our main limitation: no API access, so we automated a real browser (Selenium) in ChatGPT's logged-out guest mode. That causes three problems. (1) Fragile capture: we read the sources from ChatGPT's page; ChatGPT doesn't document it, so when the page design changes, the capture logic has to be rewritten, and sources we miss make our rates lower bounds. (2) Rate limits: guest browsers are rate-limited more strictly and get blocked often; about 45 seconds per story, so a full run takes days. Separately, the free AI service that writes our questions caps at about 1,200 to 1,500 a day. (3) Not most users: OpenAI reports about 900 million weekly users, a count of logged-in users; its own research calls logged-out users a minority. We also couldn't test other AI tools. The ask: API keys and accounts. The API returns answers and sources as clean data, in hours instead of days. If asked whether guest mode changes the findings: probably not much; one industry study (AdLift) found logged-in and logged-out answers named the same brands about 90% of the time. Trade-off: API answers may not match what a reader sees on chatgpt.com, so run the same stories both ways and compare.">
+<section class="slide" data-title="Limitations" data-notes="Speaker: Sandy (about 1 min 20 sec). We did not have API access, so we collected every answer through an automated browser, using ChatGPT in guest mode (logged out). Three consequences. (1) Fragile capture: our code reads the sources from ChatGPT's web page; when ChatGPT changes that page, the code has to be rewritten. When a source is missed, a copy goes uncounted, so our rates are lower bounds. (2) Rate limits: ChatGPT blocks guest browsers often; one story takes about 45 seconds, so a full run takes days. The free service that writes our questions is capped at about 1,200 to 1,500 a day. (3) Limited coverage: ChatGPT has about 900 million weekly users and logged-out users are a minority; we also could not test other AI tools. The ask: API keys and accounts. With the API, answers and sources come back as clean data, in hours instead of days. Hand over: 'Edison will now go through our recommendations.' If asked whether guest mode changes the findings: we expect not; the block applies to ChatGPT's bots, not the user, and one industry study (AdLift) found logged-in and logged-out answers named the same brands about 90% of the time. Full script and Q&amp;A: scripts/sandy-bottlenecks-next-semester.md.">
   <div class="kicker-s">Limitations</div>
   <h2 class="headline">Without API access, we collected answers through an automated browser in guest mode.</h2>
   <div class="lim3">
@@ -566,7 +566,7 @@
   <div class="fine r5-f reveal d4">Partner terms may already address some of these.</div>
 </section>
 
-<section class="slide section-slide" data-title="Part 6: Next steps" data-notes="Speaker: Sandy. Section slide.">
+<section class="slide section-slide" data-title="Part 6: Next steps" data-notes="Speaker: Sandy. 'Thanks, Edison. Last, the next steps for this analysis.' Then click.">
   <div class="sec-main">
     <div class="sec-n reveal">06</div>
     <div class="sec-body reveal d1">
@@ -578,7 +578,7 @@
   <ol class="sec-nav reveal d2"><li class=""><span>01</span>Project background</li><li class=""><span>02</span>Methodology</li><li class=""><span>03</span>Data and findings</li><li class=""><span>04</span>Limitations</li><li class=""><span>05</span>Recommendations</li><li class="on"><span>06</span>Next steps</li></ol>
 </section>
 
-<section class="slide" data-title="Next steps" data-notes="Speaker: Sandy (about 1.5 minutes). Three next steps, each building on what we did this semester. (1) Source: today we know whether ChatGPT read a copy of our story. Next: which source contributed most to the answer, and is it USA TODAY or a partner? (2) AI tools: the biggest competitor for the click isn't another chatbot, it's Google's AI summary at the top of search results: once readers see it, few click further (Pew: 1% click a link inside the summary). So the next round should focus on Google AI Overviews, and on logged-in ChatGPT once accounts exist. (3) Cadence: this semester was one backfill of 2025 and 2026 stories. Next: run the pipeline every day as a routine, with weekly or monthly trend reports for long-term monitoring. The pipeline and instructions are on GitHub, so whoever picks this up doesn't start from zero.">
+<section class="slide" data-title="Next steps" data-notes="Speaker: Sandy (about 1 min 20 sec). Three extensions; left is what we do now, right is what comes next. (1) Source: now we check whether ChatGPT read a copy of our story. Next: identify the main source behind each answer (USA TODAY's reporting, a partner copy, or another publisher). (2) AI tools: now ChatGPT in guest mode. Next: Google AI Overviews, the AI summary at the top of Google search results. Most of USA TODAY's reach comes through search, and Pew found only 1% of people click a link inside that summary. (3) Cadence: now one backfill of 2025 and 2026 stories. Next: run the pipeline daily and report the trend each month. The pipeline and instructions are on GitHub, so the work can continue from where we stopped. Hand back to Edison to close. Full script and Q&amp;A: scripts/sandy-bottlenecks-next-semester.md.">
   <div class="kicker-s">Next steps</div>
   <h2 class="headline">Three extensions to the analysis.</h2>
   <div class="nn">
