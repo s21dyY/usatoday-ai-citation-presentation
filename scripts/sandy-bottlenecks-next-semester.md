@@ -1,38 +1,38 @@
 # Script: Limitations and Next steps (Sandy)
 
-Slides 24–25 (about 1.5 minutes) and 28–29 (about 1.5 minutes), read aloud at a normal pace. Text in *[brackets]* is a stage note, not something to say. Words in **bold** are the labels on the slide, so say them as you reach each one.
+Slides 28–29 (about 1.5 minutes) and 32–33 (about 1.5 minutes), read aloud at a normal pace. Text in *[brackets]* is a stage note, not something to say. Words in **bold** are the labels on the slide, so say them as you reach each one.
 
 ---
 
-## Slide 24: Part 4 section slide (about 5 sec)
+## Slide 28: Part 4 section slide (about 5 sec)
 
 > Thanks, *[Charlie/Yuxian]*. Next, the limitations of our measurement.
 
-*[Click to slide 25.]*
+*[Click to slide 29.]*
 
-## Slide 25: Limitations (about 1 min 20 sec)
+## Slide 29: Limitations (about 1 min 20 sec)
 
-> We did not have API access. So we collected every answer through an automated browser, using ChatGPT in guest mode, which means logged out. That has three consequences.
+> We did not have API access. So we collected every answer through an automated browser, using ChatGPT in guest mode, which means logged out. As Michael showed, that kept the run free and fast. It also has three consequences.
 >
 > First, **fragile capture**. Our code reads the sources from ChatGPT's web page. When ChatGPT changes that page, the code has to be rewritten. And when a source is missed, a copy goes uncounted. So the rates you saw are lower bounds.
 >
-> Second, **rate limits**. ChatGPT blocks guest browsers often. One story takes about 45 seconds, so a full run takes days. The free service that writes our questions is also capped, at about 1,200 to 1,500 questions a day.
+> Second, **rate limits**. ChatGPT often limits guest browsers. The pipeline retries and replaces them, so a run of 2,400 stories finishes in about three hours. But that needs 20 to 25 browsers on one computer. The free service that writes our questions is also capped, at about 1,200 to 1,500 questions a day, so questions for 4,000 stories take about three days.
 >
 > Third, **limited coverage**. ChatGPT has about 900 million weekly users, and logged-out users are a minority of them. We also could not test other AI tools.
 >
-> So our ask is **API keys and accounts**. With the API, answers and sources come back as clean data, in hours instead of days.
+> So our ask is **API keys and accounts**. With the API, answers and sources come back as clean data, with no browser to maintain. With accounts, we can test what logged-in users see.
 >
 > Edison will now go through our recommendations.
 
 ---
 
-## Slide 28: Part 6 section slide (about 5 sec)
+## Slide 32: Part 6 section slide (about 5 sec)
 
 > *[After Edison's recommendations]* Thanks, Edison. Last, the next steps for this analysis.
 
-*[Click to slide 29.]*
+*[Click to slide 33.]*
 
-## Slide 29: Next steps (about 1 min 20 sec)
+## Slide 33: Next steps (about 1 min 20 sec)
 
 > We see three extensions. For each one, the left side is what we do now, and the right side is what comes next.
 >
@@ -69,7 +69,7 @@ Today we know a copy was among the pages ChatGPT read. We do not yet know which 
 That is recommendation 5. Logs show which usatoday.com pages AI bots request. Our data shows what readers see, including copies on Yahoo and AOL that never reach USA TODAY's servers. The two views complement each other.
 
 **"Why is the count zero?"**
-See Appendix C (slide 33).
+See Appendix C (slide 37).
 
 ## Sources for the numbers
 
@@ -78,4 +78,5 @@ See Appendix C (slide 33).
 - 1% click a link inside an AI summary: Pew Research Center, Jul 22, 2025.
 - Most reach comes through search: Project background slide (slide 5).
 - About 90% overlap logged in vs. logged out: AdLift, "Logged In or Logged Out: Do AI Platforms Choose Different Brands to Recommend?" (industry study; Q&A only, not on a slide).
-- 45 seconds per story, 1,200–1,500 questions a day: the `ai-search` pipeline README.
+- 2,400 stories in about 3 hours (2.3 and 3.4 hours in two runs), 20–25 browsers: Michael's slide 10 and its notes.
+- 1,200–1,500 questions a day: the `ai-search` pipeline README.
