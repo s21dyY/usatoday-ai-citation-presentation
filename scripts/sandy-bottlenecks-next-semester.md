@@ -69,7 +69,7 @@ Today we know a copy was among the pages ChatGPT read. We do not yet know which 
 That is recommendation 5. Logs show which usatoday.com pages AI bots request. Our data shows what readers see, including copies on Yahoo and AOL that never reach USA TODAY's servers. The two views complement each other.
 
 **"Why is the count zero?"**
-See Appendix C (slide 37).
+See Appendix D (slide 38).
 
 ## Sources for the numbers
 
