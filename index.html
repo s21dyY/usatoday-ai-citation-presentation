@@ -182,27 +182,30 @@
     <div class="sec-body reveal d1">
       <div class="sec-k">Part 3</div>
       <h2 class="sec-t">Data and findings</h2>
-      <p class="sec-s">Experiment design and seven findings</p>
+      <p class="sec-s">Five questions and what we found</p>
     </div>
   </div>
   <ol class="sec-nav reveal d2"><li class=""><span>01</span>Project background</li><li class=""><span>02</span>Methodology</li><li class="on"><span>03</span>Data and findings</li><li class=""><span>04</span>Limitations</li><li class=""><span>05</span>Recommendations</li><li class=""><span>06</span>Next steps</li></ol>
 </section>
 
-<section class="slide" data-title="What we set out to test" data-notes="Speaker: Charlie. Before the findings, what we tested. Lydia's core question was whether older and newer stories behave differently in AI answers; that is question 3. Around it, four more questions, and each one maps to a finding, so you know where each answer comes up.">
-  <div class="kicker-s">Experiment design</div>
-  <h2 class="headline">Five questions, each answered by a finding.</h2>
-  <div class="rq">
-    <div class="rq-row reveal"><span class="rq-n">1</span><span class="rq-q">Does ChatGPT cite usatoday.com directly?</span><span class="rq-f">Finding 1</span></div>
-    <div class="rq-row reveal d1"><span class="rq-n">2</span><span class="rq-q">If not, how does it reach our stories, and who gets the credit?</span><span class="rq-f">Findings 2, 5</span></div>
-    <div class="rq-row core reveal d1"><span class="rq-n">3</span><span class="rq-q">Do older (2025) and newer (2026) stories behave differently? <em>Core question</em></span><span class="rq-f">Findings 3, 4</span></div>
-    <div class="rq-row reveal d2"><span class="rq-n">4</span><span class="rq-q">Does it reuse our exact words?</span><span class="rq-f">Finding 6</span></div>
-    <div class="rq-row reveal d2"><span class="rq-n">5</span><span class="rq-q">How do we compare with other national publishers?</span><span class="rq-f">Finding 7</span></div>
+<section class="slide dx" data-title="What we set out to test" data-notes="Speaker: Charlie. Before the findings, the five questions we tested, each with its short answer. The next slides show the evidence in the same order. One: ChatGPT does not cite usatoday.com; the bot block works. Two: it reaches our stories through copies on Yahoo and AOL, and those sites get the credit. Three: answers on 2026 stories cite a copy about twice as often as answers on 2025 stories. Four: when ChatGPT cites a copy, it often reuses our exact words. Five: other publishers that ChatGPT can reach get cited; we don&#x27;t.">
+  <div class="krow"><span class="kicker-s">Experiment design</span></div>
+  <h2 class="headline">Blocking works, but our stories reach AI through copies.</h2>
+  <div class="dbody">
+    <div class="rq rqa">
+      <div class="rq-row reveal"><span class="rq-n">1</span><span class="rq-q">Does ChatGPT cite usatoday.com?</span><span class="rq-a">No</span></div>
+      <div class="rq-row reveal d1"><span class="rq-n">2</span><span class="rq-q">How does it reach our stories?</span><span class="rq-a">Through copies on Yahoo and AOL</span></div>
+      <div class="rq-row reveal d1"><span class="rq-n">3</span><span class="rq-q">Do 2025 and 2026 stories differ?</span><span class="rq-a">Copies cited twice as often in 2026</span></div>
+      <div class="rq-row reveal d2"><span class="rq-n">4</span><span class="rq-q">Does it reuse our words?</span><span class="rq-a">Often, when it cites a copy</span></div>
+      <div class="rq-row reveal d2"><span class="rq-n">5</span><span class="rq-q">How do other publishers do?</span><span class="rq-a">They get cited. We don't.</span></div>
+    </div>
   </div>
 </section>
 
-<section class="slide" data-title="Our data" data-notes="Speaker: Charlie. Our dataset in one slide. 3,992 USA TODAY Network stories: 1,992 from 2025 and 2,000 from January to October 2026, about 166 to 200 per publish month, across sports, news, life and entertainment. Life is oversampled at about 25 percent; weighting it back moves rates by under one point. 3,988 got an answer. Each row of the final file is one answer: the story, the question we asked, ChatGPT's answer, the sources it showed and every page it searched, plus our scores. Across all answers: 43,576 search results, 6,366 source labels and 3,047 links.">
+<section class="slide dx" data-title="Our data" data-notes="Speaker: Charlie. Our dataset in one slide. 3,992 USA TODAY Network stories: 1,992 from 2025 and 2,000 from January to October 2026, about 166 to 200 per publish month, across sports, news, life and entertainment. Life is oversampled at about 25 percent; weighting it back moves rates by under one point. 3,988 got an answer. Each row of the final file is one answer: the story, the question we asked, ChatGPT's answer, the sources it showed and every page it searched, plus our scores. Across all answers: 43,576 search results, 6,366 source labels and 3,047 links.">
   <div class="kicker-s">Experiment design</div>
   <h2 class="headline">Our data: one row per ChatGPT answer.</h2>
+  <div class="dbody">
   <div class="data3">
     <div class="dc reveal"><div class="dc-h">The sample</div>
       <div class="dc-big">3,992 <small>stories</small></div>
@@ -213,106 +216,104 @@
     <div class="dc reveal d2"><div class="dc-h">At a glance</div>
       <div class="glance"><div><b>3,988</b>answers</div><div><b>43,576</b>search results</div><div><b>6,366</b>source labels</div><div><b>3,047</b>links</div></div></div>
   </div>
+  </div>
 </section>
 
-<section class="slide" data-title="Finding 1: Bot block works" data-notes="Speaker: Charlie \(Part 3, about 10 minutes for slides 12 to 23). Good news first. Across almost 4,000 answers, ChatGPT showed about 53,000 sources (52,989). Only 7 were on a USA TODAY Network site, and none was a news story. Search results: 1 of 43,576, a paid contributor post on savannahnow.com. Source labels: 0 of 6,366. Links: 6 of 3,047, which are 4 newspaper home pages, 1 paid contributor post on usatoday.com and 1 ticket page. So the blocking works. Say clearly WHY it is zero: USA TODAY blocks AI bots, ChatGPT respects that, but Yahoo and AOL republish our stories, so ChatGPT reads and credits those. Expect a challenge here; backup answers are in Appendix C. Lydia's home page question: only 4 home page links in all answers, so counting them or not changes nothing. If asked: the scraper flagged 7 stories as found on our own site; 6 are licensed stories whose main page is on the partner's site (The Washington Post, MotorTrend, Pittsburgh Post-Gazette), 1 is the paid post. We don't count statesman.com, which Gannett sold in 2025.">
-  <div class="kicker-s">Finding 1 of 7</div>
+<section class="slide dx" data-title="Bot block works" data-notes="Speaker: Charlie \(Part 3, about 10 minutes for slides 12 to 23). Good news first. Across almost 4,000 answers, ChatGPT showed about 53,000 sources (52,989). Only 7 were on a USA TODAY Network site, and none was a news story. Search results: 1 of 43,576, a paid contributor post on savannahnow.com. Source labels: 0 of 6,366. Links: 6 of 3,047, which are 4 newspaper home pages, 1 paid contributor post on usatoday.com and 1 ticket page. So the blocking works. Say clearly WHY it is zero: USA TODAY blocks AI bots, ChatGPT respects that, but Yahoo and AOL republish our stories, so ChatGPT reads and credits those. Expect a challenge here; backup answers are in Appendix C. Lydia's home page question: only 4 home page links in all answers, so counting them or not changes nothing. If asked: the scraper flagged 7 stories as found on our own site; 6 are licensed stories whose main page is on the partner's site (The Washington Post, MotorTrend, Pittsburgh Post-Gazette), 1 is the paid post. We don't count statesman.com, which Gannett sold in 2025.">
+  <div class="krow"><span class="kicker-s">Does ChatGPT cite usatoday.com?</span><span class="vchip no">No</span></div>
   <h2 class="headline">No answer cited a USA TODAY news page: the AI-bot block works.</h2>
+  <div class="dbody">
   <div class="stats3 f0">
-    <div class="stat reveal"><div class="num"><span data-count="1">0</span><small>of 43,576</small></div><div class="lbl"><b>search results</b> ChatGPT looked at. That one was a paid post.</div></div>
-    <div class="stat reveal d1"><div class="num"><span class="zero" data-count="0">0</span><small>of 6,366</small></div><div class="lbl"><b>source labels</b> next to the answers named a USA TODAY site.</div></div>
+    <div class="stat reveal"><div class="num"><span data-count="1">0</span><small>of 43,576</small></div><div class="lbl"><b>search results</b> ChatGPT looked at. It was a paid post.</div></div>
+    <div class="stat reveal d1"><div class="num"><span class="zero" data-count="0">0</span><small>of 6,366</small></div><div class="lbl"><b>source labels</b> named a USA TODAY site.</div></div>
     <div class="stat reveal d2"><div class="num"><span data-count="6">0</span><small>of 3,047</small></div><div class="lbl"><b>links</b> in the answers: 4 home pages, 1 paid post, 1 ticket page. No news.</div></div>
   </div>
   <div class="fine f0-note reveal d2">Every source in 3,988 answers: 52,989 in total. Only 7 were on a USA TODAY Network site, and none was a news story.</div>
+  </div>
   <div class="sowhat reveal d3"><div class="sw-k">Why it's zero</div><div class="sw-v">usatoday.com tells AI bots not to read its pages, and ChatGPT follows that. But <b>Yahoo and AOL republish our stories</b>, so ChatGPT reads those instead.</div></div>
 </section>
 
-<section class="slide" data-title="Finding 2: Who gets cited" data-notes="Speaker: Charlie. ChatGPT still finds our reporting, through copies: the same headline on another site. The chart counts citations, not searches: source labels, the small site name after a sentence like 'Yahoo Sports +2'. Yahoo 463, AOL 223, all 292 Network sites zero. For 2026 stories, 9 to 14 percent of answers credit a copy's site (2025: 4 to 6). It's a range because a label shows the site, not the page. When ChatGPT finds a copy, it credits that site more than half the time. In the answer text, the original paper or USA TODAY is named in only about 1 in 4 of these answers (a low estimate: we searched for the exact name). Blue Water Healthy Living, in purple, is not on the partner list; more in Finding 5.">
-  <div class="kicker-s">Finding 2 of 7</div>
+<section class="slide dx" data-title="Who gets cited" data-notes="Speaker: Charlie. ChatGPT still finds our reporting, through copies: the same headline on another site. The chart counts citations, not searches: source labels, the small site name after a sentence like &#x27;Yahoo Sports +2&#x27;. Blue bars are Gannett partners from USA TODAY&#x27;s partner list. Yahoo 463 and AOL 223 are partners that host our stories. All 292 Network sites: zero. Reuters is also a partner (Reuters Connect), but its 59 labels are for Reuters&#x27; own reporting; only 1 was a copy of our story. Blue Water Healthy Living, in purple, is not a partner, and it holds copies of our stories; more on it two slides on. CBS News dropped out of the top 10: its 49 labels were mostly CBS local stations, which sit on cbsnews.com; the national CBS News label appears 23 times. For 2026 stories, 9 to 14 percent of answers credit a copy&#x27;s site (2025: 4 to 6). It&#x27;s a range because a label shows the site, not the page. When ChatGPT finds a copy, it credits that site more than half the time. In the answer text, the original paper or USA TODAY is named in only about 1 in 4 of these answers (a low estimate: we searched for the exact name).">
+  <div class="krow"><span class="kicker-s">How does it reach our stories?</span></div>
   <h2 class="headline">Yahoo and AOL receive the citations for our reporting. USA TODAY receives <span class="zero">none</span>.</h2>
-  <div class="two-col f1">
-    <div class="chart-card reveal">
-      <div class="chart-title">Source labels next to 3,988 ChatGPT answers: top 10 sites</div>
-      <div class="hbars tight">
-        <div class="hb partner" data-v="463"><span class="hb-l">Yahoo</span><span class="hb-b"></span><span class="hb-v">463</span></div>
-        <div class="hb partner" data-v="223"><span class="hb-l">AOL</span><span class="hb-b"></span><span class="hb-v">223</span></div>
-        <div class="hb" data-v="89"><span class="hb-l">Sports Illustrated</span><span class="hb-b"></span><span class="hb-v">89</span></div>
-        <div class="hb" data-v="64"><span class="hb-l">CBS Sports</span><span class="hb-b"></span><span class="hb-v">64</span></div>
-        <div class="hb" data-v="60"><span class="hb-l">On3</span><span class="hb-b"></span><span class="hb-v">60</span></div>
-        <div class="hb" data-v="59"><span class="hb-l">NFL.com</span><span class="hb-b"></span><span class="hb-v">59</span></div>
-        <div class="hb" data-v="59"><span class="hb-l">Reuters</span><span class="hb-b"></span><span class="hb-v">59</span></div>
-        <div class="hb" data-v="55"><span class="hb-l">The Washington Post</span><span class="hb-b"></span><span class="hb-v">55</span></div>
-        <div class="hb copier" data-v="54"><span class="hb-l">Blue Water Healthy Living</span><span class="hb-b"></span><span class="hb-v">54</span></div>
-        <div class="hb" data-v="49"><span class="hb-l">CBS News</span><span class="hb-b"></span><span class="hb-v">49</span></div>
-        <div class="hb us" data-v="0"><span class="hb-l">USA TODAY Network sites</span><span class="hb-b"></span><span class="hb-v">0</span></div>
+  <div class="dbody">
+    <div class="two-col f1">
+      <div class="chart-card reveal">
+        <div class="chart-title">Citations next to 3,988 answers (source labels): top 10 sites</div>
+        <div class="hbars tight">
+          <div class="hb partner" data-v="463"><span class="hb-l">Yahoo</span><span class="hb-b"></span><span class="hb-v">463</span></div>
+          <div class="hb partner" data-v="223"><span class="hb-l">AOL</span><span class="hb-b"></span><span class="hb-v">223</span></div>
+          <div class="hb" data-v="89"><span class="hb-l">Sports Illustrated</span><span class="hb-b"></span><span class="hb-v">89</span></div>
+          <div class="hb" data-v="64"><span class="hb-l">CBS Sports</span><span class="hb-b"></span><span class="hb-v">64</span></div>
+          <div class="hb" data-v="60"><span class="hb-l">On3</span><span class="hb-b"></span><span class="hb-v">60</span></div>
+          <div class="hb" data-v="59"><span class="hb-l">NFL.com</span><span class="hb-b"></span><span class="hb-v">59</span></div>
+          <div class="hb partner" data-v="59"><span class="hb-l">Reuters †</span><span class="hb-b"></span><span class="hb-v">59</span></div>
+          <div class="hb" data-v="55"><span class="hb-l">The Washington Post</span><span class="hb-b"></span><span class="hb-v">55</span></div>
+          <div class="hb copier" data-v="54"><span class="hb-l">Blue Water Healthy Living</span><span class="hb-b"></span><span class="hb-v">54</span></div>
+          <div class="hb" data-v="46"><span class="hb-l">MLB.com</span><span class="hb-b"></span><span class="hb-v">46</span></div>
+          <div class="hb us" data-v="0"><span class="hb-l">USA TODAY Network sites</span><span class="hb-b"></span><span class="hb-v">0</span></div>
+        </div>
+        <div class="legend"><span><i class="lg partner"></i>Partner</span><span><i class="lg copier"></i>Not a partner: has our copies</span><span><i class="lg other"></i>Not a partner: own reporting</span></div>
+        <div class="fine">† A partner, but cited for its own reporting.</div>
       </div>
-      <div class="legend"><span><i class="lg partner"></i>Runs copies of our stories</span><span><i class="lg copier"></i>Not a partner</span><span><i class="lg other"></i>Other news site</span></div>
-      <div class="fine">Counts are citations readers see next to the answer, not pages ChatGPT searched.</div>
-    </div>
-    <div class="meaning-stack">
-      <div class="kstats reveal d1">
-        <div class="ks"><div class="ks-n">9–14%</div><div class="ks-l">of answers about 2026 stories <b>credit a copy's site</b> (2025: 4–6%)</div></div>
-        <div class="ks"><div class="ks-n">1 in 4</div><div class="ks-l">of those answers <b>name our paper</b> anywhere in the text</div></div>
-      </div>
-      <div class="meaning reveal d2">
-        <div class="m-k">What it means for USA TODAY</div>
-        <p>Readers see our reporting <b>attributed to another site</b>.</p>
-        <p>Brand recognition and clicks go to Yahoo and AOL.</p>
+      <div class="meaning-stack">
+        <div class="kstats reveal d1">
+          <div class="ks"><div class="ks-n">9–14%</div><div class="ks-l">of answers on 2026 stories <b>credit a copy</b> (2025: 4–6%)</div></div>
+          <div class="ks"><div class="ks-n">1 in 4</div><div class="ks-l">of those answers <b>name our paper</b> in the text</div></div>
+        </div>
+        <div class="meaning reveal d2"><div class="m-k">What it means</div><p>Readers see our reporting <b>attributed to another site</b>. Brand recognition and clicks go to Yahoo and AOL.</p></div>
       </div>
     </div>
   </div>
 </section>
 
-<section class="slide" data-title="How copies reach AI" data-notes="Speaker: Charlie. Walk the picture left to right. usatoday.com is closed to AI bots, and that works. But our stories also go out to partner sites like Yahoo and AOL, and sometimes to sites that copy them. ChatGPT reads those copies and names whichever site it read. Researchers at Columbia's Tow Center saw the same thing in March 2025: ChatGPT cited a Yahoo copy of a USA TODAY story even though USA TODAY blocks its bot.">
-  <div class="kicker-s">Finding 2 of 7</div>
+<section class="slide dx" data-title="How copies reach AI" data-notes="Speaker: Charlie. Why does the block not stop this? Follow one story from left to right. usatoday.com is closed to AI bots: 0 of 6,366 source labels name a USA TODAY site, and only 1 of 43,576 search results was ours. But our stories also go out to partner sites like Yahoo and AOL, and those pages are open to AI. For 2026 stories, ChatGPT found a copy in 23 percent of answers, up from 12 percent for 2025 stories. When ChatGPT finds a copy, it credits that copy&#x27;s site 58 percent of the time (403 of 695 answers). And the reader sees the partner&#x27;s name: the paper is named in the text in only about 1 in 4 of those answers. So the block works where we control access; once a story is syndicated, the credit depends on the partner&#x27;s page. Researchers at Columbia&#x27;s Tow Center saw the same thing in March 2025: ChatGPT cited a Yahoo copy of a USA TODAY story even though USA TODAY blocks its bot.">
+  <div class="krow"><span class="kicker-s">How does it reach our stories?</span></div>
   <h2 class="headline">The block covers usatoday.com only. ChatGPT reads partner copies instead.</h2>
-  <div class="leak">
-    <div class="node us reveal"><div class="ni">📰</div><b>USA TODAY story</b><span>on usatoday.com</span></div>
-    <div class="path reveal d1">
-      <div class="lane blocked"><span class="lane-l">AI bot</span><div class="lane-line"></div><div class="lane-x">🔒 blocked</div></div>
-      <div class="lane open"><span class="lane-l">Copies</span><div class="lane-line"><i class="packet"></i></div></div>
+  <div class="dbody">
+    <div class="leak2 reveal">
+      <div class="lk2 locked"><div class="lk2-i">🔒</div><div class="lk2-t">usatoday.com</div><div class="lk2-n zero">0</div><div class="lk2-l">of 6,366 source labels name us</div><div class="lk2-tag">AI bot blocked</div></div>
+      <div class="lk2-a"><span>we syndicate</span>→</div>
+      <div class="lk2"><div class="lk2-i">📄</div><div class="lk2-t">Partner copy</div><div class="lk2-n">23%</div><div class="lk2-l">of answers on 2026 stories found one (2025: 12%)</div><div class="lk2-tag open">open to AI</div></div>
+      <div class="lk2-a"><span>AI reads it</span>→</div>
+      <div class="lk2"><div class="lk2-i">🤖</div><div class="lk2-t">ChatGPT</div><div class="lk2-n">58%</div><div class="lk2-l">of the time, it cites the copy it found</div></div>
+      <div class="lk2-a"><span>user sees</span>→</div>
+      <div class="lk2"><div class="lk2-i">👩</div><div class="lk2-t">The user</div><div class="lk2-n">1 in 4</div><div class="lk2-l">of those answers name our paper</div></div>
     </div>
-    <div class="node copy reveal d2"><div class="ni">📄</div><b>Copy on Yahoo or AOL</b><span>same story, their name</span></div>
-    <div class="path short reveal d3"><div class="lane open"><div class="lane-line"><i class="packet"></i></div></div></div>
-    <div class="node ai reveal d3"><div class="ni">🤖</div><b>ChatGPT reads the copy</b><span>and names that site</span></div>
-    <div class="path short reveal d4"><div class="lane open"><div class="lane-line"><i class="packet"></i></div></div></div>
-    <div class="node reader reveal d4"><div class="ni">👩</div><b>User</b><span>sees “Yahoo News”</span></div>
   </div>
-  <div class="sowhat reveal d4"><div class="sw-k">What it means</div><div class="sw-v">Bot blocking alone can't address this: the citation is lost <b>after</b> the story is syndicated.</div></div>
+  <div class="sowhat reveal d2"><div class="sw-k">What it means</div><div class="sw-v">Bot blocking alone can't address this: the citation is lost <b>after</b> the story is syndicated.</div></div>
 </section>
 
-<section class="slide" data-title="Finding 3: Copies doubled" data-notes="Speaker: Charlie or Yuxian. A copy of our story was in ChatGPT's search results for 11.6% of answers about 2025 stories and 23.2% for 2026 stories. Every section about doubled: sports 13 to 26, news 12 to 26, life 10 to 20, entertainment 12 to 21. The host differs: in 2026, sports copies are mostly on Yahoo Sports (21.8% of sports answers), news copies mostly on AOL (18.2%), and life and entertainment also mostly on AOL. Inside life, food and drink is highest (29.6% in 2026). One caution: our questions often didn't name a year, so 21% of answers about 2025 stories talked only about 2026. Those answers found a copy only 3.1% of the time. Leaving them out, 2025 is 13.9%, still far below 2026.">
-  <div class="kicker-s">Finding 3 of 7</div>
-  <h2 class="headline">Copies in ChatGPT's results doubled from 2025 to 2026 stories.</h2>
-  <div class="f2">
-    <div class="chart-card reveal">
-      <div class="chart-title">Answers where ChatGPT read a copy of our story</div>
-      <div class="pairs">
-        <div class="pr"><span class="pr-l">All stories</span><span class="pr-bars"><i class="b25" style="--v:11.6"></i><i class="b26" style="--v:23.2"></i></span><span class="pr-v">12% → <b>23%</b></span></div>
-        <div class="pr"><span class="pr-l">Sports</span><span class="pr-bars"><i class="b25" style="--v:13.4"></i><i class="b26" style="--v:26"></i></span><span class="pr-v">13% → <b>26%</b></span></div>
-        <div class="pr"><span class="pr-l">News</span><span class="pr-bars"><i class="b25" style="--v:11.7"></i><i class="b26" style="--v:26.3"></i></span><span class="pr-v">12% → <b>26%</b></span></div>
-        <div class="pr"><span class="pr-l">Life</span><span class="pr-bars"><i class="b25" style="--v:9.6"></i><i class="b26" style="--v:20.2"></i></span><span class="pr-v">10% → <b>20%</b></span></div>
-        <div class="pr"><span class="pr-l">Entertainment</span><span class="pr-bars"><i class="b25" style="--v:11.6"></i><i class="b26" style="--v:20.5"></i></span><span class="pr-v">12% → <b>21%</b></span></div>
+<section class="slide dx" data-title="Copies doubled" data-notes="Speaker: Charlie or Yuxian. Each bar is the share of answers in that section that cite a copy of our story: a link to the copy, or a source label for the site that holds it. 2025 stories: 6 percent. 2026 stories: 14 percent. Every section about doubled: sports 7 to 16, news 7 to 15, life 5 to 12, entertainment 7 to 15. Finding a copy doubled too: 11.6 to 23.2 percent. The host differs: in 2026, sports copies are mostly on Yahoo Sports, news, life and entertainment copies mostly on AOL. Inside life, food and drink is highest. One caution: our questions often didn&#x27;t name a year, so 21% of answers about 2025 stories talked only about 2026; those answers found a copy only 3.1% of the time. Leaving them out, 2025 finds a copy 13.9% of the time, still far below 2026.">
+  <div class="krow"><span class="kicker-s">Do 2025 and 2026 stories differ?</span></div>
+  <h2 class="headline">Cited copies doubled from 2025 to 2026 stories.</h2>
+  <div class="dbody">
+    <div class="chart-card reveal grow">
+      <div class="grow-head"><div class="chart-title">Answers that cite a copy of our story, by section</div>
+        <div class="legend"><span><i class="lg other"></i>2025 stories</span><span><i class="lg partner"></i>2026 stories</span></div></div>
+      <div class="pairs c18">
+          <div class="pr"><span class="pr-l">All stories</span><span class="pr-bars"><i class="b25" style="--v:6.3"></i><i class="b26" style="--v:13.9"></i></span><span class="pr-v">6% → <b>14%</b></span></div>
+          <div class="pr"><span class="pr-l">Sports</span><span class="pr-bars"><i class="b25" style="--v:7.3"></i><i class="b26" style="--v:16.1"></i></span><span class="pr-v">7% → <b>16%</b></span></div>
+          <div class="pr"><span class="pr-l">News</span><span class="pr-bars"><i class="b25" style="--v:6.7"></i><i class="b26" style="--v:14.5"></i></span><span class="pr-v">7% → <b>15%</b></span></div>
+          <div class="pr"><span class="pr-l">Life</span><span class="pr-bars"><i class="b25" style="--v:4.7"></i><i class="b26" style="--v:12.4"></i></span><span class="pr-v">5% → <b>12%</b></span></div>
+          <div class="pr"><span class="pr-l">Entertainment</span><span class="pr-bars"><i class="b25" style="--v:7.4"></i><i class="b26" style="--v:14.8"></i></span><span class="pr-v">7% → <b>15%</b></span></div>
       </div>
-      <div class="legend"><span><i class="lg other"></i>2025 stories</span><span><i class="lg partner"></i>2026 stories</span></div>
-      <div class="fine">2025 is a low estimate: 21% of answers about 2025 stories talked only about 2026. Leaving them out, 2025 is 14%.</div>
     </div>
-    <div class="meaning-stack">
-      <div class="meaning reveal d1"><div class="m-k">What it means</div><p>More copies on other sites means <b>more answers cite another site</b>. Sports goes through <b>Yahoo Sports</b>, the other sections mostly through <b>AOL</b>.</p></div>
-      <div class="meaning todo reveal d2"><div class="m-k">What to do</div><p>Track this rate <b>monthly</b>, by section and partner.</p></div>
+    <div class="ins3">
+      <div class="meaning reveal d1"><div class="m-k">Every section</div><p>About <b>doubled</b>. Finding a copy doubled too: 12% → 23%.</p></div>
+      <div class="meaning reveal d2"><div class="m-k">Where the copies sit</div><p>Sports on <b>Yahoo Sports</b>. News, life and entertainment mostly on <b>AOL</b>.</p></div>
+      <div class="meaning todo reveal d3"><div class="m-k">What to do</div><p>Track this rate <b>monthly</b>, by section and partner.</p></div>
     </div>
   </div>
 </section>
 
-<section class="slide" data-title="Finding 4: Yahoo to AOL" data-notes="Speaker: Charlie. Why did 2026 jump? Mostly AOL. Each line is one site; the month is when our story ran. Jan to Jul 2025: Yahoo carried our general news, 4 to 13 percent a month. Aug 2025 to Mar 2026: few copies outside Yahoo Sports. From Apr 2026: AOL jumps, up to 29 percent in June. Yahoo Sports is there every month. We checked that our questions don't cause this: the breaks stay when we only compare questions with a similar overlap with the headline. So it's not a simple age effect: newer stories have more copies in ChatGPT, not fewer. Each month has 166 to 200 answers.">
-  <div class="kicker-s">Finding 4 of 7</div>
-  <h2 class="headline">Copies shifted from Yahoo to AOL in August 2025 and April 2026.</h2>
-  <div class="mchart-card reveal">
-    <div class="mchart-head">
-      <div class="chart-title">Answers with a copy in ChatGPT's search results, by the month our story ran</div>
-      <div class="mlegend"><span><i class="ml aol"></i>AOL</span><span><i class="ml yo"></i>Yahoo, non-sports</span><span><i class="ml ys"></i>Yahoo Sports</span><span><i class="ml oth"></i>Other sites</span></div>
-    </div>
-    <svg class="mchart" viewBox="0 0 1424 400" role="img" aria-label="Line chart: share of answers with a copy in ChatGPT's search results, by publish month, for AOL, Yahoo non-sports, Yahoo Sports and other sites">
+<section class="slide dx" data-title="Yahoo to AOL" data-notes="Speaker: Charlie. Why did 2026 jump? Mostly AOL. Each line is one site; the month is when our story ran. Jan to Jul 2025: Yahoo carried our general news, 4 to 13 percent a month. Aug 2025 to Mar 2026: few copies outside Yahoo Sports. From Apr 2026: AOL jumps, up to 29 percent in June. Yahoo Sports is there every month. We checked that our questions don&#x27;t cause this: the breaks stay when we only compare questions with a similar overlap with the headline. So it&#x27;s not a simple age effect: newer stories have more copies in ChatGPT, not fewer. Each month has 166 to 200 answers.">
+  <div class="krow"><span class="kicker-s">Do 2025 and 2026 stories differ?</span></div>
+  <h2 class="headline">Copies moved from Yahoo to AOL in Aug 2025 and Apr 2026.</h2>
+  <div class="dbody">
+    <div class="mchart-card reveal">
+      <div class="chart-title">Answers that found a copy, by the month our story ran</div>
+      <svg class="mchart" viewBox="0 0 1424 400" role="img" aria-label="Line chart: share of answers with a copy in ChatGPT's search results, by publish month, for AOL, Yahoo non-sports, Yahoo Sports and other sites">
 <rect class="pband pb1" x="70.0" y="0" width="373.9" height="340.0"/>
 <text class="pb-t" x="86.0" y="24">Yahoo carries our general news</text><text class="pb-s" x="86.0" y="46">Jan to Jul 2025</text>
 <rect class="pband pb2" x="443.9" y="0" width="427.3" height="340.0"/>
@@ -434,86 +435,101 @@
 <circle class="hit" cx="1164.9" cy="144.5" r="12"><title>AOL, Sep 2026: 21.1%</title></circle>
 <circle class="hit" cx="1218.3" cy="187.1" r="12"><title>AOL, Oct 2026: 16.5%</title></circle>
 </svg>
+      <div class="mlegend below"><span><i class="ml aol"></i>AOL</span><span><i class="ml yo"></i>Yahoo, non-sports</span><span><i class="ml ys"></i>Yahoo Sports</span><span><i class="ml oth"></i>Other sites</span></div>
+    </div>
   </div>
   <div class="sowhat reveal d2"><div class="sw-k">What it means</div><div class="sw-v">Which site receives the citation follows <b>USA TODAY's partner deals</b>.</div></div>
 </section>
 
-<section class="slide" data-title="Why the shift?" data-notes="Speaker: Charlie. Two possible explanations, and our data can't tell them apart. Both are hypotheses. A: older AOL copies may have been taken down. If AOL removes stories after some time, 2025 stories would have no AOL copy left today, while 2026 stories still do, and AOL would look like it 'started' in April 2026. We have no public source on how long AOL keeps stories, so present this only as a possibility. B: the partner deals changed, e.g. Yahoo stopped carrying general news around Aug 2025 and AOL started around Apr 2026. USA TODAY's partnerships team would know the deal dates. How to find out: check the deal dates, or re-run the same stories in 3 months and see whether older AOL copies disappear.">
-  <div class="kicker-s">Finding 4 of 7</div>
-  <h2 class="headline">Why did it shift? Two possible reasons, both unconfirmed.</h2>
-  <div class="two-col reasons">
-    <div class="reason reveal"><div class="r-k">Reason A · hypothesis</div><h3>Older AOL copies were taken down</h3>
-      <p>If AOL removes stories after a while, 2025 stories would have <b>no AOL copy left today</b>, while 2026 stories still do.</p></div>
-    <div class="reason reveal d1"><div class="r-k">Reason B · hypothesis</div><h3>The partner deals changed</h3>
-      <p>Yahoo may have stopped carrying our general news around <b>August 2025</b>, and AOL may have started around <b>April 2026</b>.</p></div>
+<section class="slide dx" data-title="Why the shift?" data-notes="Speaker: Charlie. The two steps have different explanations. Yahoo first. Yahoo still has copies of our oldest stories, January to July 2025: about 1 in 10 of our local papers&#x27; stories. From August 2025 that drops below 1 percent, while Yahoo Sports keeps going every month. A time limit would remove the oldest stories first, so that&#x27;s not it. It is also not an AI block: ChatGPT still finds the old Yahoo copies and newer yahoo.com/articles pages. Yahoo&#x27;s deal is still active on USA TODAY&#x27;s partner list, so the likely change is what we send Yahoo: our local, non-sports stories. AOL second. AOL copies start with stories from April 2026, again mostly from local papers, about 1 in 5. Two possible reasons. A, our hypothesis: AOL keeps stories only for a few months, so older ones were already gone when we asked in November. Such limits exist; Google&#x27;s license for AP stories let it host them for only 30 days. AOL&#x27;s terms are not public. B: a new AOL deal. Yahoo agreed to sell AOL to Bending Spoons in October 2025, so AOL may have needed its own content deals. The timing fits, but that is our guess. How to find out: USA TODAY checks the deal dates, or a next team re-runs the same stories in 3 months; if older AOL copies disappear, it&#x27;s A.">
+  <div class="krow"><span class="kicker-s">Do 2025 and 2026 stories differ?</span></div>
+  <h2 class="headline">Yahoo stopped getting our local stories. AOL's jump is unconfirmed.</h2>
+  <div class="dbody">
+    <div class="two-col shift2">
+      <div class="sh reveal"><div class="sh-k">Yahoo · from Aug 2025</div><h3>Our local stories stopped reaching Yahoo</h3>
+        <ul class="sh-l"><li>Copies of <b>Jan–Jul 2025</b> stories are still there</li><li>After that: <b>under 1%</b>, down from about 1 in 10</li><li>Yahoo Sports continues every month</li></ul>
+        <div class="sh-n">Not a time limit, and not an AI block: old copies are still found.</div></div>
+      <div class="sh aol reveal d1"><div class="sh-k">AOL · from Apr 2026</div><h3>Two possible reasons</h3>
+        <div class="sh-r"><b>A. AOL keeps stories only for months</b><span>Our hypothesis. Such limits exist: Google could host AP stories for 30 days.</span></div>
+        <div class="sh-r"><b>B. A new AOL deal</b><span>Yahoo agreed to sell AOL in Oct 2025. AOL copies start with April 2026 stories.</span></div></div>
+    </div>
   </div>
   <div class="sowhat todo reveal d2"><div class="sw-k">How to find out</div><div class="sw-v">USA TODAY checks its <b>deal dates</b>, or we re-run the same stories in 3 months and see if older AOL copies disappear.</div></div>
 </section>
 
-<section class="slide" data-title="Finding 5: Unknown copy site" data-notes="Speaker: Charlie or Yuxian. bluewaterhealthyliving.com describes itself as an independent online magazine in Port Huron, Michigan. It has copies of 80 of our sampled stories (19 from 2025, 61 from 2026), and ChatGPT named it as the source 54 times, more than CBS News. That makes it the third-biggest home for our copies after Yahoo and AOL. ChatGPT credited it in answers about 34 of those stories (25 by source label, 17 by link). The copies come from our local papers and sit under /news/national-news/&lt;state&gt;/ on its site. Be clear: we are not saying the copies are unlicensed. We don't know, and we've asked USA TODAY.">
-  <div class="kicker-s">Finding 5 of 7</div>
+<section class="slide dx" data-title="Unknown copy site" data-notes="Speaker: Charlie or Yuxian. bluewaterhealthyliving.com describes itself as an independent online magazine in Port Huron, Michigan. It has copies of 80 of our sampled stories (19 from 2025, 61 from 2026), and ChatGPT named it as the source 54 times, more than CBS News. That makes it the third-biggest home for our copies after Yahoo and AOL. ChatGPT credited it in answers about 34 of those stories (25 by source label, 17 by link). The copies come from our local papers and sit under /news/national-news/&lt;state&gt;/ on its site. Blue Water is the biggest non-partner site, not the only one. In 152 answers ChatGPT found our headline on a site that isn&#x27;t a partner, 68 sites in all. article.wn.com, a news aggregator, has 13; about 20 small repost sites have 1 each; 13 are local news, government or social pages. Another 30 sites are where a story came from in the first place, like AP or Reuters, so they are not copies of our work. We grouped the small sites by hand. Be clear: we are not saying the copies are unlicensed. We don&#x27;t know, and we&#x27;ve asked USA TODAY.">
+  <div class="krow"><span class="kicker-s">How does it reach our stories?</span></div>
   <h2 class="headline">A non-partner site carries 80 of our stories and was cited 54 times.</h2>
-  <div class="two-col f4">
-    <div class="copier-card reveal">
-      <div class="cc-domain">bluewaterhealthyliving.com</div>
-      <div class="cc-desc">Local online magazine, Michigan · <b class="zero">not on the partner list</b></div>
-      <div class="cc-stats">
-        <div><div class="num" data-count="80">0</div><div class="lbl">of our stories copied</div></div>
-        <div><div class="num" data-count="54">0</div><div class="lbl">times ChatGPT credited it</div></div>
+  <div class="dbody">
+    <div class="two-col f4">
+      <div class="copier-card reveal">
+        <div class="cc-domain">bluewaterhealthyliving.com</div>
+        <div class="cc-desc">Online magazine, Michigan · <b class="zero">not a partner</b></div>
+        <div class="cc-stats">
+          <div><div class="num" data-count="80">0</div><div class="lbl">of our stories copied</div></div>
+          <div><div class="num" data-count="54">0</div><div class="lbl">times ChatGPT cited it</div></div>
+        </div>
       </div>
-      <div class="fine">#3 home for our copies, after Yahoo and AOL. We don't know if it's licensed.</div>
-    </div>
-    <div class="meaning-stack">
-      <div class="meaning reveal d1"><div class="m-k">What it means</div><p>If unlicensed, <b>another site benefits</b> from our reporting and receives the citation. Others may exist.</p></div>
-      <div class="meaning todo reveal d2"><div class="m-k">What to do</div><p>Check its license, and <b>watch for new copy sites</b> every month.</p></div>
+      <div class="others reveal d1">
+        <div class="oth-h">Other non-partner sites with our headline</div>
+        <div class="oth-row"><b>article.wn.com</b><span>news aggregator</span><em>13 stories</em></div>
+        <div class="oth-row"><b>About 20 repost sites</b><span>small blogs and aggregators</span><em>1 story each</em></div>
+        <div class="oth-row"><b>13 other pages</b><span>local news, government, social</span><em>12 stories</em></div>
+        <div class="oth-row dim"><b>30 original sources</b><span>AP, Reuters: not copies</span><em>29 stories</em></div>
+      </div>
     </div>
   </div>
+  <div class="sowhat todo reveal d2"><div class="sw-k">What to do</div><div class="sw-v">Check Blue Water's license, and <b>watch for new copy sites</b> every month.</div></div>
 </section>
 
-<section class="slide" data-title="Finding 6: Exact words" data-notes="Speaker: Charlie or Yuxian. Exact words means 4 or more shared five-word phrases, Michael's bar. When ChatGPT credited a copy, 38% of answers used our exact words (151 of 403). Copy read but not credited: 18% (53 of 292). No copy found: 8% (269 of 3,293), and those are mostly shared names and public facts, as Michael showed. So the closer ChatGPT got to a copy, the more of our wording it kept. Business impact: if the AI answer already repeats the article, readers get the story without reading it, so they have less reason to click through to us; and the words are credited to another site. It is also evidence that AI uses our journalism, useful in partner talks. Even with a credited copy, most answers (62%) retell the story in new words.">
-  <div class="kicker-s">Finding 6 of 7</div>
+<section class="slide dx" data-title="Exact words" data-notes="Speaker: Charlie or Yuxian. How we measure it: we cut the article and the answer into five-word phrases. 4 or more shared, about one 8-word sentence, counts as our exact words. Against a different story only 0.5 percent of answers pass, so this is not chance. When ChatGPT credited a copy, 38% of answers used our exact words (151 of 403). Copy read but not credited: 18% (53 of 292). No copy found: 8% (269 of 3,293), and those are mostly shared names and public facts, as Michael showed. So the closer ChatGPT got to a copy, the more of our wording it kept. Business impact: if the AI answer already repeats the article, readers get the story without reading it, so they have less reason to click through to us; and the words are credited to another site. It is also evidence that AI uses our journalism, useful in partner talks. Even with a credited copy, most answers (62%) retell the story in new words. And it&#x27;s rising: answers that cite a copy and reuse our words are 2.0 percent of answers on 2025 stories and 5.6 percent on 2026 stories, almost three times. The point to land: AI answers are starting to read like our news. If this keeps rising, readers get the story from the AI answer and never visit us.">
+  <div class="krow"><span class="kicker-s">Does it reuse our words?</span></div>
   <h2 class="headline">Answers that cite a copy reuse our exact words most often.</h2>
-  <div class="two-col f5">
-    <div class="big-compare three reveal">
-      <div class="bc"><div class="bc-num" data-count="38" data-suffix="%">0</div><div class="bc-bar"><i style="--v:37.5"></i></div><div class="bc-l">used our exact words when ChatGPT <b>credited a copy</b></div></div>
-      <div class="bc mid"><div class="bc-num" data-count="18" data-suffix="%">0</div><div class="bc-bar"><i style="--v:18.2"></i></div><div class="bc-l">when it <b>read a copy</b> but didn't credit it</div></div>
-      <div class="bc dimmed"><div class="bc-num" data-count="8" data-suffix="%">0</div><div class="bc-bar"><i style="--v:8.2"></i></div><div class="bc-l">when <b>no copy</b> was found</div></div>
-      <div class="fine">Out of 403, 292 and 3,293 answers. Even with a credited copy, most answers (62%) retell the story in new words.</div>
-    </div>
-    <div class="meaning-stack">
-      <div class="meaning plain reveal d1"><div class="m-k">How we measured</div><p>Cut the article and the answer into five-word phrases. <b>4 or more shared</b> = our exact words.</p></div>
-      <div class="meaning todo reveal d2"><div class="m-k">Why it matters</div><p>When the answer already repeats the article, readers have <b>little reason to click</b> through and read it, and our words carry another site's name.</p></div>
+  <div class="dbody">
+    <div class="two-col f5">
+      <div class="big-compare three reveal">
+        <div class="bc"><div class="bc-num" data-count="38" data-suffix="%">0</div><div class="bc-bar"><i style="--v:37.5"></i></div><div class="bc-l">when ChatGPT <b>cites a copy</b></div></div>
+        <div class="bc mid"><div class="bc-num" data-count="18" data-suffix="%">0</div><div class="bc-bar"><i style="--v:18.2"></i></div><div class="bc-l">when it <b>reads a copy</b> but doesn't cite it</div></div>
+        <div class="bc dimmed"><div class="bc-num" data-count="8" data-suffix="%">0</div><div class="bc-bar"><i style="--v:8.2"></i></div><div class="bc-l">when <b>no copy</b> was found</div></div>
+      </div>
+      <div class="meaning-stack">
+        <div class="howm reveal d1"><div class="m-k">How we measured</div><p>Cut the article and the answer into five-word phrases. <b>4 or more shared</b> = our exact words. A different story passes only 0.5% of the time.</p></div>
+        <div class="ks rise reveal d2"><div class="ks-n">2.0% → 5.6%</div><div class="ks-l">of answers cite a copy <b>and</b> reuse our words (2025 stories → 2026 stories)</div></div>
+      </div>
     </div>
   </div>
+  <div class="sowhat reveal d3"><div class="sw-k">Why it matters</div><div class="sw-v">AI answers start to read like our news. If this keeps rising, <b>readers get the story and never click through</b>.</div></div>
 </section>
 
-<section class="slide" data-title="Finding 7: Other publishers" data-notes="Speaker: Charlie or Yuxian. Who else gets credited for news in these answers? We counted answers that cite each national publisher, by source label or link, once per answer, leaving out sports brands and local TV stations. CBS News 53, Reuters 52, The Washington Post 47, AP 32. Fox 4, NYT 2, CNN 1, NBC 0, USA TODAY 0. The right-hand column is how many answers had that site in ChatGPT's search results; e.g. CBS News was in 194 answers' search results and cited in 53. Once ChatGPT finds a page, WaPo, CBS News and Reuters get cited about 1 time in 4 (24%, 27%, 23%). The gap is in being found: WaPo 194 answers, NYT 0, CNN 8 (transcript pages only), NBC 2. NYT's 2 credits came from archive.vn and an nyt.net page; CNN's 1 from an archive.ph copy. Why WaPo? It partnered with OpenAI in April 2025, so ChatGPT shows its summaries, quotes and links. Its robots.txt also doesn't block OpenAI's bots (checked Dec 5). Our data can't separate the two. If asked: 8 of WaPo's 47 are about stories we ran from WaPo, AP or Reuters; without them WaPo is 39. This chart counts answers, so WaPo is 47 here and 55 source labels in Finding 2. USA TODAY: 6 links went to Network home pages, a paid post and a ticket page, none to a news story.">
-  <div class="kicker-s">Finding 7 of 7</div>
+<section class="slide dx" data-title="Other publishers" data-notes="Speaker: Charlie or Yuxian. Who else gets credited for news in these answers? We counted answers that cite each national publisher, by source label or link, once per answer, leaving out sports brands and local TV stations, including the CBS local stations that sit on cbsnews.com. Reuters 52, The Washington Post 47, AP 32, ABC News 24, CBS News 21. Fox 4, NYT 2, CNN 1, NBC 0, USA TODAY 0. The right-hand column is how many answers had that site in ChatGPT&#x27;s search results; e.g. The Washington Post was in 194 answers&#x27; search results and cited in 47. Once ChatGPT finds a page, WaPo, Reuters and ABC News get cited about 1 time in 4 (24%, 23%, 25%). The gap is in being found: WaPo 194 answers, NYT 0, CNN 8 (transcript pages only), NBC 2. NYT&#x27;s 2 credits came from archive.vn and an nyt.net page; CNN&#x27;s 1 from an archive.ph copy. Why WaPo? It partnered with OpenAI in April 2025, so ChatGPT shows its summaries, quotes and links. Its robots.txt also doesn&#x27;t block OpenAI&#x27;s bots (checked Dec 5). Our data can&#x27;t separate the two. If asked: 8 of WaPo&#x27;s 47 are about stories we ran from WaPo, AP or Reuters; without them WaPo is 39. This chart counts answers, so WaPo is 47 here and 55 source labels on the earlier chart. USA TODAY: 6 links went to Network home pages, a paid post and a ticket page, none to a news story.">
+  <div class="krow"><span class="kicker-s">How do other publishers do?</span></div>
   <h2 class="headline">Publishers ChatGPT can access get cited. USA TODAY, NYT and CNN rarely appear.</h2>
-  <div class="two-col f1 fc">
-    <div class="chart-card reveal">
-      <div class="cmp-head"><span class="chart-title">Answers that cite each national publisher</span><span class="cmp-f">In search results</span></div>
-      <div class="hbars tight cmp">
-        <div class="hb" data-v="53"><span class="hb-l">CBS News</span><span class="hb-b"></span><span class="hb-v">53</span><span class="hb-f">194</span></div>
-        <div class="hb" data-v="52"><span class="hb-l">Reuters</span><span class="hb-b"></span><span class="hb-v">52</span><span class="hb-f">218</span></div>
-        <div class="hb partner" data-v="47"><span class="hb-l">The Washington Post</span><span class="hb-b"></span><span class="hb-v">47</span><span class="hb-f">194</span></div>
-        <div class="hb" data-v="32"><span class="hb-l">Associated Press</span><span class="hb-b"></span><span class="hb-v">32</span><span class="hb-f">216</span></div>
-        <div class="hb" data-v="24"><span class="hb-l">ABC News</span><span class="hb-b"></span><span class="hb-v">24</span><span class="hb-f">83</span></div>
-        <div class="hb" data-v="4"><span class="hb-l">Fox News</span><span class="hb-b"></span><span class="hb-v">4</span><span class="hb-f">32</span></div>
-        <div class="hb" data-v="2"><span class="hb-l">The New York Times</span><span class="hb-b"></span><span class="hb-v">2</span><span class="hb-f">0</span></div>
-        <div class="hb" data-v="1"><span class="hb-l">CNN</span><span class="hb-b"></span><span class="hb-v">1</span><span class="hb-f">8</span></div>
-        <div class="hb" data-v="0"><span class="hb-l">NBC News</span><span class="hb-b"></span><span class="hb-v">0</span><span class="hb-f">2</span></div>
-        <div class="hb us" data-v="0"><span class="hb-l">USA TODAY Network</span><span class="hb-b"></span><span class="hb-v">0</span><span class="hb-f">1</span></div>
+  <div class="dbody">
+    <div class="two-col f1 fc">
+      <div class="chart-card reveal">
+        <div class="cmp-head"><span class="chart-title">Answers that cite each national publisher</span><span class="cmp-f">In search results</span></div>
+        <div class="hbars tight cmp">
+          <div class="hb" data-v="52"><span class="hb-l">Reuters</span><span class="hb-b"></span><span class="hb-v">52</span><span class="hb-f">218</span></div>
+          <div class="hb partner" data-v="47"><span class="hb-l">The Washington Post</span><span class="hb-b"></span><span class="hb-v">47</span><span class="hb-f">194</span></div>
+          <div class="hb" data-v="32"><span class="hb-l">Associated Press</span><span class="hb-b"></span><span class="hb-v">32</span><span class="hb-f">216</span></div>
+          <div class="hb" data-v="24"><span class="hb-l">ABC News</span><span class="hb-b"></span><span class="hb-v">24</span><span class="hb-f">83</span></div>
+          <div class="hb" data-v="21"><span class="hb-l">CBS News</span><span class="hb-b"></span><span class="hb-v">21</span><span class="hb-f">61</span></div>
+          <div class="hb" data-v="4"><span class="hb-l">Fox News</span><span class="hb-b"></span><span class="hb-v">4</span><span class="hb-f">32</span></div>
+          <div class="hb" data-v="2"><span class="hb-l">The New York Times</span><span class="hb-b"></span><span class="hb-v">2*</span><span class="hb-f">0</span></div>
+          <div class="hb" data-v="1"><span class="hb-l">CNN</span><span class="hb-b"></span><span class="hb-v">1*</span><span class="hb-f">8</span></div>
+          <div class="hb" data-v="0"><span class="hb-l">NBC News</span><span class="hb-b"></span><span class="hb-v">0</span><span class="hb-f">2</span></div>
+          <div class="hb us" data-v="0"><span class="hb-l">USA TODAY Network</span><span class="hb-b"></span><span class="hb-v">0</span><span class="hb-f">1</span></div>
+        </div>
+        <div class="legend"><span><i class="lg partner"></i>Partnered with OpenAI (Apr 2025)</span><span><i class="lg other"></i>Other publisher</span></div>
+        <div class="fine">* NYT and CNN were cited through archive copies, not their own sites.</div>
       </div>
-      <div class="legend"><span><i class="lg partner"></i>Partnered with OpenAI (Apr 2025)</span><span><i class="lg other"></i>Other national publisher</span><span><i class="lg us"></i>USA TODAY: no news story cited</span></div>
-      <div class="fine">In search results = answers whose search results had a page from that site.</div>
-    </div>
-    <div class="meaning-stack">
-      <div class="kstats reveal d1">
-        <div class="ks"><div class="ks-n">1 in 4</div><div class="ks-l">found pages get cited, for <b>WaPo, CBS News and Reuters</b> alike</div></div>
-        <div class="ks"><div class="ks-n">0</div><div class="ks-l"><b>nytimes.com</b> pages in 43,576 search results. NYT and CNN also barely appear.</div></div>
+      <div class="meaning-stack">
+        <div class="kstats reveal d1">
+          <div class="ks"><div class="ks-n">1 in 4</div><div class="ks-l">found pages get cited, for <b>WaPo, Reuters and ABC News</b> alike</div></div>
+          <div class="ks"><div class="ks-n">0</div><div class="ks-l"><b>nytimes.com</b> pages in 43,576 search results</div></div>
+        </div>
+        <div class="meaning reveal d2"><div class="m-k">Why WaPo gets cited</div><p>It <b>partnered with OpenAI</b> in April 2025, and it <b>doesn't block</b> ChatGPT's search bot.</p></div>
       </div>
-      <div class="meaning reveal d2"><div class="m-k">Why WaPo gets cited</div><p>It <b>partnered with OpenAI</b> in April 2025, and it <b>doesn't block</b> ChatGPT's search bot. Our data can't tell which matters more.</p></div>
     </div>
   </div>
 </section>
@@ -660,6 +676,10 @@ Do not mention yourself.</pre>
     <li>robots.txt files of washingtonpost.com, cbsnews.com and foxnews.com, accessed Dec 5, 2026.</li>
     <li>USA TODAY Co. AI licensing announcements: Perplexity (Jul 30, 2025), Microsoft (Oct 30, 2025), Meta (Dec 5, 2025).</li>
     <li>A. Chatterji et al., “How People Use ChatGPT,” OpenAI and NBER working paper, Sep 2025 (logged-out users excluded as a minority share). <a href="https://cdn.openai.com/pdf/a253471f-8260-40c6-a2cc-aa93fe9f142e/economic-research-chatgpt-usage-paper.pdf" target="_blank">openai.com</a></li>
+    <li>TechCrunch, “Bending Spoons to acquire AOL,” Oct 29, 2025. <a href="https://techcrunch.com/2025/10/29/bending-spoons-to-acquire-aol/" target="_blank">techcrunch.com</a></li>
+    <li>Techdirt, “Google Stops Hosting AP News,” Jan 11, 2010 (the AP license let Google host stories for 30 days). <a href="https://archive.techdirt.com/articles/20100111/0744197702.shtml" target="_blank">techdirt.com</a></li>
+    <li>yahoo.com/robots.txt, copy of Nov 16, 2026.</li>
+    <li>Gannett content partner list, shared by USA TODAY, Dec 2026.</li>
   </ol>
 </section>
 
