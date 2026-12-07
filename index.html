@@ -69,7 +69,7 @@
 
 <section class="slide" data-title="Team" data-notes="Speaker: Jun. Quick introductions: six CMU MISM students who have built these systems in industry. One line each, then move on to the agenda.">
   <div class="kicker-s">Team</div>
-  <h2 class="headline">Six CMU MISM students with industry experience in data, ML and software.</h2>
+  <h2 class="headline">Meet the Team</h2>
   <div class="team6">
     <div class="tm reveal"><img src="assets/team/jun.png" alt="Jun Wang"><div class="tm-n">Jun Wang</div><div class="tm-r">Project Manager</div><div class="tm-x">Amazon · Wisers</div><div class="tm-s">Vanderbilt</div></div>
     <div class="tm reveal d1"><img src="assets/team/charlie.png" alt="Charlie Sun"><div class="tm-n">Charlie Sun</div><div class="tm-r">Data Engineer</div><div class="tm-x">Alibaba · TikTok</div><div class="tm-s">SUFE</div></div>
@@ -82,7 +82,7 @@
 
 <section class="slide" data-title="Agenda" data-notes="Speaker: Jun. Goal: what we learned, what to do about it, and how to keep the work going. Six parts; each starts with a section slide so the hand-overs are clear. The appendix holds method details, the question prompt, backup answers and sources.">
   <div class="kicker-s">Agenda</div>
-  <h2 class="headline">What we learned, what to do about it, and how to keep the work going.</h2>
+  <h2 class="headline">Agenda.</h2>
   <ol class="agenda">
     <li class="reveal"><span class="ag-n">1</span><span class="ag-t">Project background</span></li>
     <li class="reveal d1"><span class="ag-n">2</span><span class="ag-t">Methodology</span></li>
@@ -91,7 +91,6 @@
     <li class="reveal d2"><span class="ag-n">5</span><span class="ag-t">Recommendations</span></li>
     <li class="reveal d3"><span class="ag-n">6</span><span class="ag-t">Next steps</span></li>
   </ol>
-  <div class="fine ag-f reveal d4">Appendix: method details, question prompt, backup answers, sources</div>
 </section>
 
 <section class="slide section-slide" data-title="Part 1: Project background" data-notes="Speaker: Jun. Section slide. One line: let's start with why this matters.">
@@ -378,7 +377,7 @@
   </div>
 </section>
 
-<section class="slide dx" data-title="Bot block works" data-notes="Speaker: Charlie (Part 3, about 10 minutes for slides 16 to 27). Good news first. Across almost 4,000 answers, ChatGPT showed about 53,000 sources (52,989). Only 7 were on a USA TODAY Network site, and none was a news story. Search results: 1 of 43,576, a paid contributor post on savannahnow.com. Source labels: 0 of 6,366. Links: 6 of 3,047, which are 4 newspaper home pages, 1 paid contributor post on usatoday.com and 1 ticket page. So the blocking works. Say clearly WHY it is zero: USA TODAY blocks AI bots, ChatGPT respects that, but Yahoo and AOL republish our stories, so ChatGPT reads and credits those. Expect a challenge here; backup answers are in Appendix C. Lydia's home page question: only 4 home page links in all answers, so counting them or not changes nothing. If asked: the scraper flagged 7 stories as found on our own site; 6 are licensed stories whose main page is on the partner's site (The Washington Post, MotorTrend, Pittsburgh Post-Gazette), 1 is the paid post. We don't count statesman.com, which Gannett sold in 2025.">
+<section class="slide dx" data-title="Bot block works" data-notes="Speaker: Charlie (Part 3, about 10 minutes for slides 16 to 27). Good news first. Across almost 4,000 answers, ChatGPT showed about 53,000 sources (52,989). Only 7 were on a USA TODAY Network site, and none was a news story. Search results: 1 of 43,576, a paid contributor post on savannahnow.com. Source labels: 0 of 6,366. Links: 6 of 3,047, which are 4 newspaper home pages, 1 paid contributor post on usatoday.com and 1 ticket page. So the blocking works. Say clearly WHY it is zero: USA TODAY blocks AI bots, ChatGPT respects that, but Yahoo and AOL republish our stories, so ChatGPT reads and credits those. Expect a challenge here; backup answers are in Appendix D. Lydia's home page question: only 4 home page links in all answers, so counting them or not changes nothing. If asked: the scraper flagged 7 stories as found on our own site; 6 are licensed stories whose main page is on the partner's site (The Washington Post, MotorTrend, Pittsburgh Post-Gazette), 1 is the paid post. We don't count statesman.com, which Gannett sold in 2025.">
   <div class="krow"><span class="kicker-s">Does ChatGPT cite usatoday.com?</span><span class="vchip no">No</span></div>
   <h2 class="headline">No answer cited a USA TODAY news page: the AI-bot block works.</h2>
   <div class="dbody">
@@ -387,7 +386,6 @@
     <div class="stat reveal d1"><div class="num"><span class="zero" data-count="0">0</span><small>of 6,366</small></div><div class="lbl"><b>source labels</b> named a USA TODAY site.</div></div>
     <div class="stat reveal d2"><div class="num"><span data-count="6">0</span><small>of 3,047</small></div><div class="lbl"><b>links</b> in the answers: 4 home pages, 1 paid post, 1 ticket page. No news.</div></div>
   </div>
-  <div class="fine f0-note reveal d2">Every source in 3,988 answers: 52,989 in total. Only 7 were on a USA TODAY Network site, and none was a news story.</div>
   </div>
   <div class="sowhat reveal d3"><div class="sw-k">Why it's zero</div><div class="sw-v">usatoday.com tells AI bots not to read its pages, and ChatGPT follows that. But <b>Yahoo and AOL republish our stories</b>, so ChatGPT reads those instead.</div></div>
 </section>
@@ -738,7 +736,6 @@
     <li class="reveal d3"><span class="r5-n">4</span><span class="r5-i" aria-hidden="true">📅</span><b>Run the pipeline every month</b></li>
     <li class="reveal d4"><span class="r5-n">5</span><span class="r5-i" aria-hidden="true">🗄️</span><b>Add server-log analysis of AI-bot visits</b></li>
   </ol>
-  <div class="fine r5-f reveal d4">Partner terms may already address some of these.</div>
 </section>
 
 <section class="slide section-slide" data-title="Part 6: Next steps" data-notes="Speaker: Sandy. 'Thanks, Edison. Last, the next steps for this analysis.' Then click.">
